@@ -1,15 +1,15 @@
 # Table of Contents
-- [General]()
-  + [*``Material``]()
-  + [*``Amount``]()
-  + [*``Damage Value``]()
-  + [``Display``]()
-    + [``Name``]()
-    + [``Anvil Name``]()
-  + [``Details``]()
-- [Custom Item Meta]()
-  + [``Item Description``]()
-  + [``<Category Name>``]()
+- [General](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#general)
+  + [*``Material``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#material)
+  + [*``Amount``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#amount-and-damage-value)
+  + [*``Damage Value``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#amount-and-damage-value)
+  + [``Display``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#display)
+    + [``Name``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#name)
+    + [``Anvil Name``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#anvil-name)
+  + [``Details``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#details)
+- [Custom Item Meta](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#custom-item-meta)
+  + [``Item Description``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#item-description)
+  + [``<Category Name>``](https://github.com/nahkd123/nahkdItem/wiki/YAML-Configuration-for-items#category-name)
 
 # General
 ## *``Material``
